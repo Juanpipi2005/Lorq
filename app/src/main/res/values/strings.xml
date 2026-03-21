@@ -1,13 +1,24 @@
 <resources>
-    <string name="app_name">Lorq2</string>
+    <string name="app_name">Lorq</string>
     <string name="hint_search">¿Qué estás buscando hoy?</string>
+    <string name="desc_back">Volver</string>
+    <string name="desc_search">Buscar</string>
     <string name="cta_men">MEN</string>
     <string name="cta_women">WOMEN</string>
+    <string name="chip_women">★  WOMEN</string>
     <string name="label_email">Correo Electrónico</string>
     <string name="helper_email">Inscríbete para novedades exclusivas!</string>
     <string name="label_reserved">Derechos Reservados</string>
     <string name="banner_desc">Banner</string>
     <string name="whatsapp">WhatsApp</string>
+    <string name="desc_men_image_1">Men image 1</string>
+    <string name="desc_men_image_2">Men image 2</string>
+    <string name="desc_men_image_3">Men image 3</string>
+    <string name="desc_men_image_4">Men image 4</string>
+    <string name="desc_women_image_1">Women image 1</string>
+    <string name="desc_women_image_2">Women image 2</string>
+    <string name="desc_women_image_3">Women image 3</string>
+    <string name="desc_women_image_4">Women image 4</string>
     <string name="desc_instagram">Instagram</string>
     <string name="desc_copyright">Copyright</string>
     <string name="desc_facebook">Facebook</string>

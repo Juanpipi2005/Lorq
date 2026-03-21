@@ -1,0 +1,177 @@
+CHECKLIST EJECUTABLE - PROYECTO LORQ
+====================================
+
+ANTES DE LEER (Verifica que tengas):
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+□ Android Studio instalado
+□ Emulador o dispositivo físico
+□ Proyecto en: D:\OneDrive - IUE\Desktop\workspace\Lorq2
+□ 30 minutos a 2 horas (según profundidad)
+
+
+LECTURA Y COMPRENSIÓN (Orden recomendado):
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+□ Leer: LEEME_PRIMERO.txt (2 min)
+□ Leer: MAPA_NAVEGACION.txt (3 min)
+□ Leer: RESUMEN_FINAL.txt (5 min)
+□ Leer: 00_INICIO_AQUI.md (10 min)
+□ Leer: PROXIMOS_PASOS.txt (5 min)
+
+
+ENTENDER EL PROBLEMA:
+━━━━━━━━━━━━━━━━━━━━━
+□ Leer: CAMBIOS_REALIZADOS.md (10 min)
+□ Entender qué estaba mal antes
+□ Entender qué está bien ahora
+
+
+PREPARACIÓN PARA PRESENTACIÓN:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+□ Leer: PRESENTACION_IF2004.md (30 min)
+□ Leer: DIAGRAMAS_FLUJOS.md (15 min)
+□ Escribir respuestas a los 5 bloques
+□ Practicar con tus compañeros
+□ Practicar 3 veces mínimo
+
+
+EJECUCIÓN Y PRUEBAS:
+━━━━━━━━━━━━━━━━━━━
+□ Abrir Android Studio
+□ Abrir proyecto en D:\OneDrive - IUE\Desktop\workspace\Lorq2
+□ Esperar a que sincronice Gradle (1-5 min)
+□ Presionar Shift + F10 para ejecutar
+□ Esperar a que compile (2-3 min)
+□ App abre en emulador/dispositivo
+
+
+PRUEBA CRÍTICA - ROTACIÓN:
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+En la app:
+□ Toca botón MEN
+□ Escribe algo en el buscador (ej: "pantalones")
+□ Presiona Ctrl + F12 (emulador) o gira dispositivo
+□ ¿El texto sigue ahí?
+  □ SÍ → ✅ PERFECTO (anota que funciona)
+  □ NO → ❌ PROBLEMA (contacta soporte)
+□ Vuelve al menú (toca botón atrás)
+□ Toca botón WOMEN
+□ Repite las pruebas en WOMEN
+
+
+VERIFICACIÓN FINAL:
+━━━━━━━━━━━━━━━━━━
+□ MainActivity abre sin crash
+□ Botón MEN funciona
+□ Botón WOMEN funciona
+□ Búsqueda MEN funciona
+□ Búsqueda WOMEN funciona
+□ Texto se preserva al rotar en MEN
+□ Texto se preserva al rotar en WOMEN
+□ Botón atrás funciona en ambas
+□ Vuelve a MainActivity correctamente
+
+
+DOCUMENTACIÓN - SI NECESITAS PROFUNDIDAD:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+□ Leer: GUIA_TECNICA_COMPLETA.md (45 min)
+□ Leer: ANALISIS_ERRORES_Y_SOLUCION.md (15 min)
+□ Leer: INDICE_DOCUMENTOS.md (10 min)
+□ Leer: WOMEN_INTERFAZ.md (10 min)
+□ Leer: README_PROYECTO.md (10 min)
+
+
+SOLUCIÓN DE PROBLEMAS:
+━━━━━━━━━━━━━━━━━━━━━━
+Si la app NO ejecuta:
+□ Leer: COMO_EJECUTAR.md
+□ Verificar que Java está instalado (java -version)
+□ Limpiar y rebuild: ./gradlew clean build
+□ Recrear emulador en Device Manager
+
+Si el texto se pierde:
+□ Leer: CAMBIOS_REALIZADOS.md
+□ Leer: DIAGRAMAS_FLUJOS.md
+□ Verificar que MenActivity.kt está actualizado
+□ Verificar que WomenActivity.kt está actualizado
+
+
+PRESENTACIÓN FINAL:
+━━━━━━━━━━━━━━━━━
+Antes de presentar:
+□ Todos los integrantes leyeron los documentos
+□ Todos pueden explicar el problema
+□ Todos pueden explicar la solución
+□ Todos pueden responder preguntas
+□ Practicaron la presentación 3 veces
+□ Tienen la app ejecutando sin errores
+□ Probaron la rotación varias veces
+□ Tienen tiempo estimado: 15 minutos
+
+Durante la presentación:
+□ Explicar el problema (Bloque 1)
+□ Explicar la arquitectura (Bloque 2)
+□ Mostrar los flujos (Bloque 3)
+□ Demostrar en vivo (Bloque 4)
+□ Explicar uso de IA (Bloque 5)
+□ Rotar pantalla varias veces en demo
+□ Responder preguntas del docente
+
+
+ENVÍO A GITHUB (Opcional pero recomendado):
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+□ Abre PowerShell en la carpeta
+□ git init
+□ git remote add origin https://github.com/Juanpipi2005/Lorq.git
+□ git add .
+□ git commit -m "Versión final"
+□ git push -u origin main
+□ Verifica que GitHub tiene tus cambios
+
+
+CHECKLIST FINAL - ¿ESTÁS LISTO?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+□ ¿Entiendes el problema?
+□ ¿Entiendes la solución?
+□ ¿La app ejecuta sin errores?
+□ ¿El texto se preserva al rotar?
+□ ¿Practicaste la presentación?
+□ ¿Tienes respuestas a preguntas?
+□ ¿Todos los integrantes entienden?
+□ ¿Tienes documentación de respaldo?
+
+Si marcaste TODO: ✅ ¡ESTÁS LISTO PARA PRESENTAR!
+
+
+RESUMEN DE TIEMPO:
+━━━━━━━━━━━━━━━━━
+Lectura + comprensión:        60-90 minutos
+Ejecución + pruebas:          15-20 minutos
+Práctica de presentación:     30-45 minutos
+                             ─────────────
+                TOTAL:       105-155 minutos (1.5-2.5 horas)
+
+Recomendación: Hazlo en 2-3 horas máximo.
+
+
+PUNTOS CRÍTICOS A NO OLVIDAR:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━
+1. El texto DEBE preservarse al rotar (25% nota)
+2. La presentación DEBE ser en 15 minutos
+3. TODOS deben participar (no una sola persona)
+4. El docente puede hacer preguntas (prepárate)
+5. La app NO necesita estar "terminada"
+
+
+¿DUDAS?
+━━━━━
+→ Consulta INDICE_DOCUMENTOS.md para saber qué leer
+→ Consulta COMO_EJECUTAR.md si no ejecuta
+→ Consulta GUIA_TECNICA_COMPLETA.md para profundidad
+
+
+PRÓXIMO PASO:
+━━━━━━━━━━━━
+Marca la primera línea: □ Leer: LEEME_PRIMERO.txt
+
+¡VAMOS! 🚀
+

@@ -25,5 +25,11 @@ class MainActivity : AppCompatActivity() {
             val intent = Intent(this, MenActivity::class.java)
             startActivity(intent)
         }
+
+        val btnWomen = findViewById<Button>(R.id.btnWomen)
+        btnWomen.setOnClickListener {
+            val intent = Intent(this, WomenActivity::class.java)
+            startActivity(intent)
+        }
     }
 }

@@ -1,0 +1,175 @@
+GUIA DE PRESENTACION - EVALUACION PARCIAL IF2004
+Proyecto: Lorq
+Duracion maxima: 15 min
+
+==================================================
+CHECKLIST RAPIDA (ANTES DE EXPONER)
+==================================================
+[ ] Todos saben explicar el problema (quien, contexto, consecuencia).
+[ ] Todos saben explicar la arquitectura actual (Activities + XML + navegacion por Intent).
+[ ] Tenemos al menos 2 flujos escritos antes de la demo.
+[ ] Probamos rotacion de pantalla y verificamos que no se pierda el estado visible clave.
+[ ] La app abre bien: Home -> MEN -> volver -> WOMEN -> volver.
+[ ] Cada integrante tiene un bloque asignado.
+[ ] Tenemos respuestas cortas para preguntas tecnicas del docente.
+
+
+==================================================
+GUIA DE EXPOSICION (15 MIN)
+==================================================
+
+0:00 - 0:30 | APERTURA
+"Hoy mostramos el avance de Lorq: problema real, decisiones tecnicas,
+flujos clave, demo en vivo y como usamos IA en el proceso."
+
+0:30 - 2:30 | BLOQUE 1: EL PROBLEMA
+Mensaje sugerido:
+- Usuario objetivo: joven que busca ropa por categoria de forma rapida desde movil.
+- Contexto: normalmente revisa redes o varias paginas y pierde tiempo para encontrar referencias.
+- Problema: no tiene un flujo simple para entrar, filtrar por categoria y navegar rapido.
+- Por que app movil: acceso inmediato, interfaz directa y uso en cualquier momento.
+
+Frase corta para cerrar:
+"Lorq existe para reducir friccion en la exploracion inicial de catalogo desde el celular."
+
+2:30 - 5:30 | BLOQUE 2: DECISIONES DE ARQUITECTURA
+Estado actual (honesto y tecnico):
+- Estructura principal en Activities con layouts XML.
+- Pantalla principal en MainActivity.
+- Pantallas de catalogo separadas: MenActivity y WomenActivity.
+- Navegacion explicita con Intent desde botones MEN/WOMEN.
+- Regreso al menu con boton back que ejecuta finish() en cada catalogo.
+
+Justificacion:
+- Separar por Activity reduce mezcla de responsabilidades en esta etapa.
+- Facilita iterar rapido en UI y navegacion base.
+- Es una base para evolucionar a MVVM cuando haya datos dinamicos.
+
+Que pasaria sin esta separacion:
+- MainActivity se vuelve muy grande y dificil de mantener.
+- Mayor riesgo de errores al tocar varios flujos en la misma pantalla.
+
+5:30 - 8:00 | BLOQUE 3: FLUJOS PRINCIPALES (ANTES DE DEMO)
+
+Flujo 1: Exploracion MEN
+Actor: usuario.
+Accion: abre la app y pulsa MEN.
+Sistema: MainActivity crea Intent a MenActivity.
+Resultado: usuario ve catalogo MEN y puede volver al menu con back.
+
+Flujo 2: Exploracion WOMEN
+Actor: usuario.
+Accion: en Home pulsa WOMEN.
+Sistema: MainActivity crea Intent a WomenActivity.
+Resultado: usuario ve catalogo WOMEN con espacios de imagen tipo placeholder.
+
+Flujo 3: Navegacion y regreso
+Actor: usuario en catalogo.
+Accion: pulsa boton volver.
+Sistema: Activity actual se cierra con finish().
+Resultado: regresa a Home sin romper flujo.
+
+8:00 - 13:00 | BLOQUE 4: DEMO EN VIVO
+Orden recomendado:
+1) Abrir app y mostrar logo/nombre Lorq.
+2) Escribir algo en campo de busqueda de Home.
+3) Rotar pantalla (vertical/horizontal) y verificar estado visible esperado.
+4) Entrar a MEN, mostrar grid e imagenes.
+5) Volver al menu con boton back.
+6) Entrar a WOMEN, mostrar placeholders.
+7) Volver al menu.
+
+Nota tecnica importante:
+- Si algo no sobrevive a rotacion, explicarlo y mostrar plan de correccion.
+- Nunca ocultar fallas; defender decision y mejora esperada.
+
+13:00 - 15:00 | BLOQUE 5: USO DE IA EN EL DESARROLLO
+Guion sugerido:
+- "Usamos IA para acelerar maquetacion XML y ajustes de navegacion."
+- "Tambien para crear una pantalla WOMEN espejo de MEN con placeholders."
+- "La IA sugirio detalles que tuvimos que ajustar manualmente (ejemplo: visibilidad del boton back y textos)."
+- "La validacion final siempre fue del equipo, probando en emulador/dispositivo."
+
+Cierre:
+"La IA acelero iteraciones, pero las decisiones tecnicas y la validacion funcional fueron nuestras."
+
+
+==================================================
+REPARTO POR INTEGRANTES (PLANTILLA)
+==================================================
+Integrante 1:
+- Problema + apertura.
+
+Integrante 2:
+- Arquitectura + justificaciones tecnicas.
+
+Integrante 3:
+- Flujos + demo guiada.
+
+Integrante 4 (si aplica):
+- Uso de IA + cierre + preguntas.
+
+Regla de oro:
+- Todos deben poder responder al menos 1 pregunta tecnica.
+
+
+==================================================
+PREGUNTAS PROBABLES DEL DOCENTE (CON RESPUESTA CORTA)
+==================================================
+1) "Por que eligieron esta arquitectura?"
+Respuesta corta:
+"Porque en esta etapa priorizamos separar flujos de UI por pantalla para mantener codigo claro.
+Es base para migrar a MVVM cuando integremos datos dinamicos."
+
+2) "Que pasa al rotar pantalla?"
+Respuesta corta:
+"Validamos en demo que el estado visible clave se conserva. Si hay perdida puntual,
+mostramos exactamente donde y cual es el ajuste tecnico siguiente."
+
+3) "Donde vive el estado de cada pantalla?"
+Respuesta corta:
+"En esta fase vive en la capa UI de cada Activity y en el estado de vistas.
+En la siguiente iteracion moveremos estado de negocio a ViewModel."
+
+4) "Que les dio la IA y que corrigieron ustedes?"
+Respuesta corta:
+"IA acelero estructura base de layouts y navegacion; nosotros corregimos detalle visual,
+consistencia de textos y validacion final en ejecucion real."
+
+5) "Que harian en la siguiente iteracion?"
+Respuesta corta:
+"Migrar a MVVM, agregar capa de datos/repositorio y pruebas para estados de pantalla."
+
+
+==================================================
+PLAN DE ENSAYO (ULTIMAS 24 HORAS)
+==================================================
+T-24h:
+- Repartir bloques y practicar speech de cada uno (2 rondas).
+
+T-12h:
+- Probar demo completa 3 veces seguidas.
+- Verificar transiciones Home/MEN/WOMEN y boton volver.
+- Verificar rotacion en al menos 2 pantallas.
+
+T-2h:
+- Revisar tiempos (max 15 min).
+- Practicar respuestas rapidas de preguntas tecnicas.
+- Dejar emulador/dispositivo listo.
+
+T-10min:
+- Abrir app antes de pasar.
+- Confirmar orden de quien habla primero.
+
+
+==================================================
+REFERENCIA RAPIDA DEL PROYECTO LORQ
+==================================================
+- Home: MainActivity
+- Catalogo MEN: MenActivity
+- Catalogo WOMEN: WomenActivity
+- Navegacion: botones MEN/WOMEN + back con finish()
+- Nombre visible de app: Lorq
+
+Fin de la guia.
+

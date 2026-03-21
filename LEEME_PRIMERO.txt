@@ -1,0 +1,68 @@
+PROYECTO LORQ - RESUMEN RÁPIDO
+==============================
+
+QUÉ PASÓ:
+---------
+Tu app perdía el texto al rotar la pantalla en MEN y WOMEN.
+
+QUÉ SE HIZO:
+-----------
+1. Se corrigió MenActivity.kt
+2. Se corrigió WomenActivity.kt
+3. Se crearon 11 documentos de guía
+
+RESULTADO:
+---------
+✅ El texto ahora se preserva al rotar
+✅ Todo funciona correctamente
+✅ Está listo para presentar
+
+DOCUMENTOS CREADOS (11 archivos):
+---------------------------------
+1. MAPA_NAVEGACION.txt        ← Empieza aquí (estás leyendo)
+2. RESUMEN_FINAL.txt          ← Resumen visual
+3. 00_INICIO_AQUI.md          ← Info general
+4. PROXIMOS_PASOS.txt         ← Qué hacer ahora
+5. PRESENTACION_IF2004.md     ← Tu presentación
+6. DIAGRAMAS_FLUJOS.md        ← Visualizaciones
+7. CAMBIOS_REALIZADOS.md      ← Antes vs Después
+8. GUIA_TECNICA_COMPLETA.md   ← Profundidad técnica
+9. COMO_EJECUTAR.md           ← Si no ejecuta
+10. INDICE_DOCUMENTOS.md      ← Índice de todos
+11. ANALISIS_ERRORES_Y_SOLUCION.md ← Detalles
+
+QUÉ HACER AHORA:
+----------------
+PASO 1: Lee 00_INICIO_AQUI.md (5 minutos)
+PASO 2: Lee PRESENTACION_IF2004.md (30 minutos)
+PASO 3: Ejecuta la app (Shift + F10 en Android Studio)
+PASO 4: Prueba rotación (Ctrl + F12)
+PASO 5: Practica presentación (15 minutos)
+PASO 6: ¡A presentar!
+
+CÓDIGO MODIFICADO:
+------------------
+- MenActivity.kt     (Mejorada restauración de estado)
+- WomenActivity.kt   (Mejorada restauración de estado)
+
+PRUEBA CRÍTICA:
+---------------
+1. En la app, toca MEN
+2. Escribe algo (ej: "pantalones")
+3. Rota la pantalla (Ctrl + F12)
+4. ¿El texto sigue ahí?
+   ✅ SÍ → Perfecto
+   ❌ NO → Hay problema
+
+TIEMPO ESTIMADO:
+----------------
+- Lectura completa: 2 horas
+- Lectura rápida: 30 minutos
+- Ejecución + prueba: 10 minutos
+
+PRÓXIMO PASO:
+-------------
+Abre: 00_INICIO_AQUI.md
+
+¡Éxito! 🚀
+
