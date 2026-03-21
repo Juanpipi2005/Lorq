@@ -1,10 +1,13 @@
 package com.stivenlopera.lorq2
 
+import android.content.Intent
+import android.net.Uri
 import android.os.Bundle
 import android.text.Editable
 import android.text.TextWatcher
 import android.widget.EditText
 import android.widget.ImageButton
+import android.widget.ImageView
 import androidx.activity.viewModels
 import androidx.appcompat.app.AppCompatActivity
 import com.stivenlopera.lorq2.viewmodel.SearchViewModel
@@ -48,6 +51,11 @@ class WomenActivity : AppCompatActivity() {
         btnBack.setOnClickListener {
             finish()
         }
+
+        // Configurar botón de Instagram
+        findViewById<ImageView>(R.id.btnInstagram)?.setOnClickListener {
+            val intent = Intent(Intent.ACTION_VIEW, Uri.parse("https://www.instagram.com/lorq.co?igsh=MTc5YnFiNjZudWpjNQ=="))
+            startActivity(intent)
+        }
     }
 }
-

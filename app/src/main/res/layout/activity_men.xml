@@ -5,7 +5,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:fitsSystemWindows="true"
-    android:background="@color/bg_light"
+    android:background="@color/bg_dark"
     tools:context=".MenActivity">
 
     <androidx.constraintlayout.widget.ConstraintLayout
@@ -13,7 +13,7 @@
         android:layout_height="wrap_content"
         android:padding="12dp">
 
-        <!-- Dot + Logo similar to main -->
+        <!-- Back Button -->
         <ImageButton
             android:id="@+id/btnBack"
             android:layout_width="40dp"
@@ -22,11 +22,12 @@
             android:background="@drawable/bg_search"
             android:padding="6dp"
             android:src="@android:drawable/ic_media_previous"
-            app:tint="@color/neutral_text"
+            app:tint="@color/white"
             android:contentDescription="@string/desc_back"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toTopOf="parent" />
 
+        <!-- Dot + Logo -->
         <View
             android:id="@+id/topDot"
             android:layout_width="18dp"
@@ -43,7 +44,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="@string/app_name"
-            android:textColor="@color/neutral_text"
+            android:textColor="@color/white"
             android:textStyle="bold"
             android:textSize="26sp"
             android:letterSpacing="0.15"
@@ -72,8 +73,8 @@
                 android:importantForAutofill="no"
                 android:paddingStart="16dp"
                 android:paddingEnd="12dp"
-                android:textColor="@color/neutral_text"
-                android:textColorHint="@color/neutral_subtle"
+                android:textColor="@color/white"
+                android:textColorHint="@color/text_hint"
                 android:inputType="text"
                 android:textSize="14sp"
                 app:layout_constraintStart_toStartOf="parent"
@@ -87,7 +88,7 @@
                 android:layout_height="28dp"
                 android:layout_marginEnd="12dp"
                 android:src="@android:drawable/ic_menu_search"
-                app:tint="@color/neutral_subtle"
+                app:tint="@color/text_hint"
                 android:contentDescription="@string/desc_search"
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintTop_toTopOf="parent"
@@ -107,22 +108,22 @@
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintEnd_toEndOf="parent" />
 
-        <!-- MEN chip centered under banner -->
+        <!-- MEN chip -->
         <Button
             android:id="@+id/chipMen"
             android:layout_width="120dp"
             android:layout_height="40dp"
             android:layout_marginTop="8dp"
-            android:background="@drawable/bg_chip_primary"
+            android:backgroundTint="@color/white"
             android:text="★  MEN"
-            android:textColor="@android:color/white"
+            android:textColor="@color/black"
             android:textAllCaps="false"
             app:layout_constraintTop_toBottomOf="@id/img_banner"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintHorizontal_bias="0.5" />
 
-        <!-- Grid 2x2 with rounded cards like in main -->
+        <!-- Grid 2x2 -->
         <GridLayout
             android:id="@+id/gridMen"
             android:layout_width="0dp"
@@ -142,6 +143,7 @@
                 android:layout_columnWeight="1"
                 android:layout_margin="8dp"
                 app:cardCornerRadius="16dp"
+                app:cardBackgroundColor="@color/black"
                 app:cardUseCompatPadding="true">
 
                 <ImageView
@@ -159,6 +161,7 @@
                 android:layout_columnWeight="1"
                 android:layout_margin="8dp"
                 app:cardCornerRadius="16dp"
+                app:cardBackgroundColor="@color/black"
                 app:cardUseCompatPadding="true">
 
                 <ImageView
@@ -176,6 +179,7 @@
                 android:layout_columnWeight="1"
                 android:layout_margin="8dp"
                 app:cardCornerRadius="16dp"
+                app:cardBackgroundColor="@color/black"
                 app:cardUseCompatPadding="true">
 
                 <ImageView
@@ -193,6 +197,7 @@
                 android:layout_columnWeight="1"
                 android:layout_margin="8dp"
                 app:cardCornerRadius="16dp"
+                app:cardBackgroundColor="@color/black"
                 app:cardUseCompatPadding="true">
 
                 <ImageView
@@ -206,7 +211,7 @@
 
         </GridLayout>
 
-        <!-- Footer minimal similar to main -->
+        <!-- Footer -->
         <LinearLayout
             android:layout_width="0dp"
             android:layout_height="wrap_content"
@@ -222,7 +227,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="@string/label_reserved"
-                android:textColor="@color/neutral_text"
+                android:textColor="@color/text_secondary"
                 android:textSize="12sp" />
 
             <LinearLayout
@@ -232,9 +237,13 @@
                 android:layout_marginTop="8dp">
 
                 <ImageView
+                    android:id="@+id/btnInstagram"
                     android:layout_width="28dp"
                     android:layout_height="28dp"
                     android:src="@drawable/ic_instagram"
+                    app:tint="@color/white"
+                    android:clickable="true"
+                    android:focusable="true"
                     android:contentDescription="@string/desc_instagram" />
 
                 <Space android:layout_width="12dp" android:layout_height="1dp" />
@@ -243,14 +252,19 @@
                     android:layout_width="28dp"
                     android:layout_height="28dp"
                     android:src="@drawable/ic_copyright"
+                    app:tint="@color/white"
                     android:contentDescription="@string/desc_copyright" />
 
                 <Space android:layout_width="12dp" android:layout_height="1dp" />
 
                 <ImageView
+                    android:id="@+id/btnFacebook"
                     android:layout_width="28dp"
                     android:layout_height="28dp"
                     android:src="@drawable/ic_facebook"
+                    app:tint="@color/white"
+                    android:clickable="true"
+                    android:focusable="true"
                     android:contentDescription="@string/desc_facebook" />
             </LinearLayout>
         </LinearLayout>
